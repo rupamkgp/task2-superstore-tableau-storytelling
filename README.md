@@ -23,6 +23,7 @@ Data_Visualization_and_Storytelling/
 Create interactive visualizations and an executive storyboard analyzing the **Sample - Superstore** dataset (**2014–2017**) to uncover revenue drivers, profit leaks, seasonal trends, and regional performance patterns.
 
 * **Tool Used:** Tableau Public
+* **Live Interactive Dashboard:** [Superstore Sales & Profit Story (Tableau Public)](https://public.tableau.com/shared/C6FZWDP9Y?:display_count=n&:origin=viz_share_link)
 * **Dataset:** [`Dataset/Sample - Superstore.csv`](Dataset/Sample%20-%20Superstore.csv) (9,994 records, Jan 2014 – Dec 2017)
 * **Storyboard Report:** [`Final_Result/pdf/storyboard.pdf`](Final_Result/pdf/storyboard.pdf) (4-page PDF: title page + 3 story points)
 
