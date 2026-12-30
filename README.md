@@ -1,5 +1,24 @@
 # Task 2: Data Visualization and Storytelling (Superstore Dataset)
 
+## Repository Structure
+```text
+Data_Visualization_and_Storytelling/
+├── Dataset/
+│   └── Sample - Superstore.csv                              # Raw dataset (9,994 rows, 2014–2017)
+├── Final_Result/
+│   ├── images/
+│   │   ├── Screenshot 2026-12-30 at 8.44.18 PM.png          # Full dashboard overview
+│   │   ├── Screenshot 2026-12-30 at 8.44.48 PM.png          # KPI summary table
+│   │   ├── Screenshot 2026-12-30 at 8.44.59 PM.png          # Monthly sales vs. profit trend
+│   │   ├── Screenshot 2026-12-30 at 8.45.12 PM.png          # Sub-category profit chart
+│   │   └── Screenshot 2026-12-30 at 8.45.28 PM.png          # Regional profit map
+│   └── pdf/
+│       └── storyboard.pdf                                   # Exported Tableau Storyboard (4 pages)
+└── README.md                                                # Project overview, KPIs & insights
+```
+
+---
+
 ## Objective
 Create interactive visualizations and an executive storyboard analyzing the **Sample - Superstore** dataset (**2014–2017**) to uncover revenue drivers, profit leaks, seasonal trends, and regional performance patterns.
 
@@ -58,22 +77,3 @@ Create interactive visualizations and an executive storyboard analyzing the **Sa
    Investigate regional discounting and fulfillment costs in the largest loss-making states: **Texas (-$25,729)**, **Ohio (-$16,971)**, **Pennsylvania (-$15,560)**, **Illinois (-$12,608)**, and **North Carolina (-$7,491)**. At the same time, replicate winning strategies from top performers such as **California ($76,381)**, **New York ($74,039)**, and **Washington ($33,403)**.
 5. **Lift Overall Profit Margin Above 12.5%:**
    Curbing losses in **Tables/Bookcases/Supplies** and moderating heavy Q4 discounting can noticeably raise the current **12.47%** overall margin across the **$2.30M** revenue base.
-
----
-
-## Repository Structure
-```text
-Data_Visualization_and_Storytelling/
-├── Dataset/
-│   └── Sample - Superstore.csv                              # Raw dataset (9,994 rows, 2014–2017)
-├── Final_Result/
-│   ├── images/
-│   │   ├── Screenshot 2026-12-30 at 8.44.18 PM.png          # Full dashboard overview
-│   │   ├── Screenshot 2026-12-30 at 8.44.48 PM.png          # KPI summary table
-│   │   ├── Screenshot 2026-12-30 at 8.44.59 PM.png          # Monthly sales vs. profit trend
-│   │   ├── Screenshot 2026-12-30 at 8.45.12 PM.png          # Sub-category profit chart
-│   │   └── Screenshot 2026-12-30 at 8.45.28 PM.png          # Regional profit map
-│   └── pdf/
-│       └── storyboard.pdf                                   # Exported Tableau Storyboard (4 pages)
-└── README.md                                                # Project overview, KPIs & insights
-```
